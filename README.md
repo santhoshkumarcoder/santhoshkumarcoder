@@ -18,6 +18,7 @@ Data Engineer and AI Engineer with 4+ years in data and software, based in Dubai
 | Project | Problem it solves | Built with |
 |---|---|---|
 | [AURA AI](https://github.com/santhoshkumarcoder/aura-ai) | Chat grounded in your own documents, with persistent memory | FastAPI, Next.js, TypeScript |
+| AI Health Symptom Checker (private code) | Guides users on how urgent their symptoms look, in English and Tamil. Not medical advice | FastAPI, Next.js, Claude, GPT-4o |
 | [RAG vs Graph RAG](https://github.com/santhoshkumarcoder/rag-vs-graph-rag) | Which approach handles relationship questions better? | Python |
 | [E-Commerce Price Tracker](https://github.com/santhoshkumarcoder/ecommerce-price-tracker) | Tracks product prices and how they change | Python, Playwright |
 | [WhatsApp Web Automation](https://github.com/santhoshkumarcoder/whatsapp-web-automation) | Sends messages without manual typing | Python, Playwright |
